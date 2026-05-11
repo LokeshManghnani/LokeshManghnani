@@ -1,16 +1,78 @@
-## Hi there 👋
+# Hi there 👋 I'm Lokesh Manghnani
 
-<!--
-**LokeshManghnani/LokeshManghnani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Backend & DevOps Engineer with 3+ years of experience building scalable microservices, cloud-native systems, and high-performance distributed applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Tech Stack
+
+**Backend**
+
+* Java, Spring Boot, Hibernate, REST APIs, Microservices
+
+**Cloud & DevOps**
+
+* AWS, Docker, Kubernetes, Terraform
+* CI/CD (Jenkins, GitHub Actions)
+
+**Data & Streaming**
+
+* Apache Kafka, Apache Spark, Hadoop
+
+**Monitoring**
+
+* Grafana, Prometheus, ELK Stack
+
+**Database**
+
+* MySQL, PostgreSQL, MongoDB, Redis
+
+---
+
+## 📌 Featured Work
+
+### 🚀 Cloud-Native Microservices Platform
+
+* Built scalable system handling **500K+ requests/day**
+* Used **Kafka for async processing**
+* Deployed using **Kubernetes with auto-scaling**
+
+---
+
+### ⚙️ Infrastructure Automation Framework
+
+* Automated infra using **Terraform + AWS**
+* Reduced setup time from **2 days → 30 mins**
+
+---
+
+### 📊 Real-Time Analytics Pipeline
+
+* Built streaming pipeline using **Kafka + Spark**
+* Improved processing efficiency by **55%**
+
+---
+
+## 📄 Resume
+
+📥 [Download Resume](./resume/resume.pdf)
+
+---
+
+## 💡 What I Bring
+
+* Strong backend + system design mindset
+* Real production experience (scaling + performance)
+* DevOps + Cloud hands-on
+* Problem-solving attitude
+
+---
+
+## 📫 Connect
+
+* LinkedIn: [Add link]
+* GitHub: [Add link]
+
+---
+
+⭐ Always open to challenging backend and cloud engineering roles!
